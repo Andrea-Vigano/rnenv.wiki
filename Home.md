@@ -1,4 +1,5 @@
-#Welcome
+# Welcome
+
 Operations between numbers aren't new, they are normally performed by the language itself, but in the case of
 mathematically represented real numbers, sometimes it is not possible to perform the operation required without a
 loss in precision. Normally, this is not a big deal, but with this project our task is to permit a way to
